@@ -60,5 +60,28 @@ while True:
 
         print(f"\n총 점수 : {score}/3")
 
+        if score == 3:
+            print("🏆 등급 : A")
+        elif score == 2:
+            print("🥈 등급 : B")
+        elif score == 1:
+            print("🥉 등급 : C")
+        else:
+            print("💀 등급 : F")
+
+        while True:
+            retry = input("\n다시 하시겠습니까? (Y/N) : ").lower()
+
+            if retry == "y":
+                print("게임을 다시 시작합니다!")
+                break
+
+            elif retry == "n":
+                print("👋게임을 종료합니다.")
+                exit()
+
+            else:
+                print("⚠ Y 또는 N만 입력하세요.")
+
     else:
-        print("잘못 입력했습니다.")
+        print("⚠ 잘못 입력했습니다.")
