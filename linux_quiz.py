@@ -42,5 +42,23 @@ while True:
     elif menu == "1":
         print("게임을 시작합니다.")
 
+        score = 0
+
+        quiz = random.sample(question_list, 3)
+
+        for question, answer in quiz:
+            print(f"\n❓ {question}")
+
+            user_answer = input("정답 : ").lower()
+
+            if user_answer == answer.lower():
+                print("⭕ 정답입니다!")
+                score += 1
+            else:
+                print("❌ 오답입니다.")
+                print(f"정답은 {answer}였습니다.")
+
+        print(f"\n총 점수 : {score}/3")
+
     else:
         print("잘못 입력했습니다.")
